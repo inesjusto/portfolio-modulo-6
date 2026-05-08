@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 2 — IF/ELSE vs SWITCH/CASE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="logo">
+        <span>IJ</span>
+        <div>
+            <strong>Portfólio M6</strong>
+            <small>Fundamentos da Programação</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudos-modulo.html">Conteúdos</a>
+        <a href="csharp.html">C#</a>
+        <a href="trabalho-avaliacao-2.html">Avaliação 2</a>
+        <a href="noticia-do-dia.html">Notícias</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="section-title">
+        <p>Atividade 2</p>
+        <h2>IF/ELSE vs SWITCH/CASE</h2>
+    </section>
+
+    <section class="info-card">
+        <h2>Definição</h2>
+        <p>
+            O <strong>if/else</strong> é uma estrutura de decisão usada para executar
+            diferentes instruções conforme uma condição seja verdadeira ou falsa.
+            O <strong>switch/case</strong> é usado quando existe uma variável com várias
+            opções possíveis, tornando o código mais organizado em menus ou escolhas fixas.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Para que serve e quando usar</h2>
+        <ul>
+            <li>Usa-se <strong>if/else</strong> para testar condições mais complexas.</li>
+            <li>Usa-se <strong>switch/case</strong> quando há várias opções concretas.</li>
+            <li>Ambos ajudam o programa a tomar decisões.</li>
+        </ul>
+
+        <p>
+            Exemplo real: num menu de uma aplicação, o switch pode ser usado para
+            escolher entre “1 - Somar”, “2 - Subtrair” ou “3 - Sair”.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplo simples explicado</h2>
+
+        <p><strong>Entrada:</strong> nota do aluno: 12</p>
+        <p><strong>Processamento:</strong> verificar se a nota é maior ou igual a 9,5.</p>
+        <p><strong>Saída:</strong> “Aprovado”.</p>
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplo aplicado</h2>
+
+        <p>
+            Num programa de classificação escolar, o utilizador introduz uma nota.
+            Se a nota for inferior a 9,5, o programa mostra “Reprovado”.
+            Se for igual ou superior a 9,5, mostra “Aprovado”.
+            Para menus com opções fixas, como escolher uma operação matemática,
+            o switch torna o código mais claro.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Erro comum e correção</h2>
+
+        <p>
+            Um erro comum no <strong>switch</strong> é esquecer o <strong>break</strong>.
+            Sem o break, o programa pode continuar a executar outros casos.
+        </p>
+
+        <p>
+            A correção é colocar <strong>break;</strong> no fim de cada case.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Mini-trecho em C#</h2>
+
+<pre><code>Console.Write("Escolha uma opção: ");
+int opcao = int.Parse(Console.ReadLine());
+
+switch (opcao)
+{
+    case 1:
+        Console.WriteLine("Opção: Somar");
+        break;
+    case 2:
+        Console.WriteLine("Opção: Subtrair");
+        break;
+    default:
+        Console.WriteLine("Opção inválida");
+        break;
+}</code></pre>
+    </section>
+
+    <section class="info-card">
+        <a class="btn secondary" href="avaliacao2-atividade-1.html">← Atividade anterior</a>
+        <a class="btn primary" href="avaliacao2-atividade-3.html">Próxima atividade →</a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025/2026 — Inês Duarte Justo | 12.º TGEI</p>
+</footer>
+
+</body>
+</html>

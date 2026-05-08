@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 1 — Parse vs TryParse</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="logo">
+        <span>IJ</span>
+        <div>
+            <strong>Portfólio M6</strong>
+            <small>Fundamentos da Programação</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudos-modulo.html">Conteúdos</a>
+        <a href="csharp.html">C#</a>
+        <a href="trabalho-avaliacao-2.html">Avaliação 2</a>
+        <a href="noticia-do-dia.html">Notícias</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="section-title">
+        <p>Atividade 1</p>
+        <h2>Parse vs TryParse e validação de input</h2>
+    </section>
+
+    <section class="info-card">
+        <h2>Definição</h2>
+        <p>
+            Em C#, o método <strong>Parse</strong> converte texto para outro tipo de dado,
+            como inteiro ou decimal. No entanto, se o texto não tiver um formato válido,
+            o programa pode gerar erro. O <strong>TryParse</strong> também faz a conversão,
+            mas de forma mais segura, porque verifica primeiro se a conversão é possível.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Para que serve e quando usar</h2>
+        <p>Deve ser usado quando o programa recebe dados introduzidos pelo utilizador.</p>
+
+        <ul>
+            <li>Usa-se <strong>Parse</strong> quando existe certeza de que o valor é válido.</li>
+            <li>Usa-se <strong>TryParse</strong> quando o valor vem do utilizador.</li>
+            <li>Ajuda a evitar crashes causados por entradas inválidas.</li>
+        </ul>
+
+        <p>
+            Exemplo real: numa aplicação que pede a idade do utilizador,
+            deve ser usado TryParse para garantir que a pessoa escreveu um número.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplo simples explicado</h2>
+
+        <p><strong>Entrada:</strong> "17"</p>
+        <p><strong>Processamento:</strong> converter o texto para número inteiro.</p>
+        <p><strong>Saída:</strong> idade válida: 17.</p>
+
+        <p>
+            Se o utilizador escrever “dezassete”, o Parse pode causar erro,
+            mas o TryParse permite mostrar uma mensagem de aviso.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplo aplicado</h2>
+
+        <p>
+            Imaginemos um programa que calcula se um aluno é maior de idade.
+            O utilizador escreve a idade. Se escrever 18, o programa converte
+            corretamente e mostra que é maior de idade. Se escrever “abc”,
+            o programa deve avisar que o valor introduzido não é válido.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Erro comum e correção</h2>
+
+        <p>
+            Um erro comum é usar <strong>Parse</strong> diretamente com dados escritos
+            pelo utilizador. Se o utilizador escrever letras em vez de números,
+            o programa pode parar.
+        </p>
+
+        <p>
+            A correção é usar <strong>TryParse</strong>, pois este devolve verdadeiro
+            ou falso conforme a conversão seja possível.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Mini-trecho em C#</h2>
+
+<pre><code>Console.Write("Introduza a idade: ");
+string texto = Console.ReadLine();
+
+int idade;
+
+if (int.TryParse(texto, out idade))
+{
+    Console.WriteLine("Idade válida: " + idade);
+}
+else
+{
+    Console.WriteLine("Valor inválido.");
+}</code></pre>
+    </section>
+
+    <section class="info-card">
+        <a class="btn secondary" href="trabalho-avaliacao-2.html">← Voltar</a>
+        <a class="btn primary" href="avaliacao2-atividade-2.html">Próxima atividade →</a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025/2026 — Inês Duarte Justo | 12.º TGEI</p>
+</footer>
+
+</body>
+</html>

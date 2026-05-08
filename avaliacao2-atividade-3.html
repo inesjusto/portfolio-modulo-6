@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 3 — FOR vs WHILE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="logo">
+        <span>IJ</span>
+        <div>
+            <strong>Portfólio M6</strong>
+            <small>Fundamentos da Programação</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudos-modulo.html">Conteúdos</a>
+        <a href="csharp.html">C#</a>
+        <a href="trabalho-avaliacao-2.html">Avaliação 2</a>
+        <a href="noticia-do-dia.html">Notícias</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="section-title">
+        <p>Atividade 3</p>
+        <h2>FOR vs WHILE</h2>
+    </section>
+
+    <section class="info-card">
+        <h2>Definição</h2>
+
+        <p>
+            Os ciclos <strong>for</strong> e <strong>while</strong> são estruturas
+            de repetição utilizadas para executar instruções várias vezes.
+        </p>
+
+        <p>
+            O ciclo <strong>for</strong> é normalmente usado quando se conhece
+            o número de repetições. O ciclo <strong>while</strong> é usado quando
+            a repetição depende de uma condição.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Para que serve e quando usar</h2>
+
+        <ul>
+            <li>O <strong>for</strong> é ideal para contagens.</li>
+            <li>O <strong>while</strong> é usado quando não se sabe quantas vezes o ciclo irá repetir.</li>
+            <li>Ambos permitem automatizar tarefas repetitivas.</li>
+        </ul>
+
+        <p>
+            Exemplo real: mostrar os números de 1 a 10 no ecrã pode ser feito
+            com um ciclo for. Já um programa que continua a pedir password
+            até estar correta pode usar while.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplo simples explicado</h2>
+
+        <p><strong>Entrada:</strong> contador inicial = 1</p>
+
+        <p><strong>Processamento:</strong>
+            repetir enquanto o contador for menor ou igual a 5.
+        </p>
+
+        <p><strong>Saída:</strong>
+            números de 1 até 5.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplo aplicado</h2>
+
+        <p>
+            Numa aplicação escolar, um professor pode usar um ciclo for
+            para mostrar as classificações de todos os alunos da turma.
+        </p>
+
+        <p>
+            Um ciclo while pode ser usado num sistema de login,
+            onde o utilizador continua a tentar inserir a password
+            correta até conseguir entrar.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Erro comum e correção</h2>
+
+        <p>
+            Um erro comum no ciclo <strong>while</strong> é esquecer atualizar
+            a variável de controlo. Isso provoca um ciclo infinito.
+        </p>
+
+        <p>
+            A correção é garantir que a variável é alterada dentro do ciclo.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Mini-trecho em C#</h2>
+
+<pre><code>// Exemplo FOR
+
+for (int i = 1; i <= 5; i++)
+{
+    Console.WriteLine(i);
+}
+
+// Exemplo WHILE
+
+int x = 1;
+
+while (x <= 5)
+{
+    Console.WriteLine(x);
+    x++;
+}</code></pre>
+
+    </section>
+
+    <section class="info-card">
+
+        <a class="btn secondary" href="avaliacao2-atividade-2.html">
+            ← Atividade anterior
+        </a>
+
+        <a class="btn primary" href="avaliacao2-atividade-4.html">
+            Próxima atividade →
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025/2026 — Inês Duarte Justo | 12.º TGEI</p>
+</footer>
+
+</body>
+</html>

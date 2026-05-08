@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 4 — Arrays 1D</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="logo">
+        <span>IJ</span>
+        <div>
+            <strong>Portfólio M6</strong>
+            <small>Fundamentos da Programação</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudos-modulo.html">Conteúdos</a>
+        <a href="csharp.html">C#</a>
+        <a href="trabalho-avaliacao-2.html">Avaliação 2</a>
+        <a href="noticia-do-dia.html">Notícias</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="section-title">
+        <p>Atividade 4</p>
+        <h2>Arrays (1D): índice, percorrer e estatísticas</h2>
+    </section>
+
+    <section class="info-card">
+
+        <h2>Definição</h2>
+
+        <p>
+            Um <strong>array</strong> é uma estrutura de dados utilizada para
+            guardar vários valores do mesmo tipo numa única variável.
+        </p>
+
+        <p>
+            Num array unidimensional (1D), cada elemento é identificado
+            por um índice que começa na posição 0.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Para que serve e quando usar</h2>
+
+        <ul>
+            <li>Guardar vários valores relacionados.</li>
+            <li>Percorrer conjuntos de dados automaticamente.</li>
+            <li>Calcular estatísticas como média, máximo e mínimo.</li>
+        </ul>
+
+        <p>
+            Exemplo real: guardar as notas de uma turma e calcular
+            a média final dos alunos.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Exemplo simples explicado</h2>
+
+        <p><strong>Entrada:</strong> notas = 10, 15, 18</p>
+
+        <p><strong>Processamento:</strong>
+            percorrer o array e somar os valores.
+        </p>
+
+        <p><strong>Saída:</strong>
+            média das notas.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Exemplo aplicado</h2>
+
+        <p>
+            Numa aplicação escolar, as notas dos alunos podem ser
+            guardadas num array.
+        </p>
+
+        <p>
+            O programa percorre todas as posições para calcular:
+        </p>
+
+        <ul>
+            <li>Maior nota</li>
+            <li>Menor nota</li>
+            <li>Média da turma</li>
+            <li>Número de alunos aprovados</li>
+        </ul>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Erro comum e correção</h2>
+
+        <p>
+            Um erro comum é tentar aceder a uma posição que não existe,
+            por exemplo:
+        </p>
+
+<pre><code>notas[10]</code></pre>
+
+        <p>
+            quando o array só possui 5 posições.
+        </p>
+
+        <p>
+            A correção é garantir que o índice está dentro dos limites
+            do array.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Mini-trecho em C#</h2>
+
+<pre><code>int[] notas = { 10, 15, 18 };
+
+int soma = 0;
+
+for (int i = 0; i < notas.Length; i++)
+{
+    soma += notas[i];
+}
+
+double media = (double)soma / notas.Length;
+
+Console.WriteLine("Média = " + media);</code></pre>
+
+    </section>
+
+    <section class="info-card">
+
+        <a class="btn secondary" href="avaliacao2-atividade-3.html">
+            ← Atividade anterior
+        </a>
+
+        <a class="btn primary" href="avaliacao2-atividade-5.html">
+            Próxima atividade →
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025/2026 — Inês Duarte Justo | 12.º TGEI</p>
+</footer>
+
+</body>
+</html>

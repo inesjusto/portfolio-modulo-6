@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 8 — Consola vs Windows Forms</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">
+        <span>IJ</span>
+
+        <div>
+            <strong>Portfólio M6</strong>
+            <small>Fundamentos da Programação</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudos-modulo.html">Conteúdos</a>
+        <a href="csharp.html">C#</a>
+        <a href="trabalho-avaliacao-2.html">Avaliação 2</a>
+        <a href="noticia-do-dia.html">Notícias</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="section-title">
+        <p>Atividade 8</p>
+        <h2>Consola vs Windows Forms</h2>
+    </section>
+
+    <section class="info-card">
+
+        <h2>Definição</h2>
+
+        <p>
+            As aplicações de <strong>Consola</strong> funcionam através de texto,
+            utilizando o teclado e o monitor para interação com o utilizador.
+        </p>
+
+        <p>
+            As aplicações <strong>Windows Forms</strong> utilizam interfaces gráficas
+            com botões, caixas de texto, menus e eventos.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Para que serve e quando usar</h2>
+
+        <ul>
+            <li>As aplicações de consola são mais simples e rápidas de desenvolver.</li>
+            <li>As aplicações Windows Forms oferecem uma interface gráfica mais amigável.</li>
+            <li>Ambas podem ser utilizadas para resolver problemas e criar aplicações.</li>
+        </ul>
+
+        <p>
+            Exemplo real: uma calculadora simples pode ser criada em consola,
+            enquanto uma aplicação gráfica de gestão escolar pode usar Windows Forms.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Exemplo simples explicado</h2>
+
+        <p><strong>Consola:</strong></p>
+
+        <p>
+            O utilizador escreve os dados através do teclado
+            e o resultado aparece em texto no ecrã.
+        </p>
+
+        <p><strong>Windows Forms:</strong></p>
+
+        <p>
+            O utilizador interage através de botões,
+            caixas de texto e janelas gráficas.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Exemplo aplicado</h2>
+
+        <p>
+            Um programa de cálculo de médias pode existir em duas versões:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Consola:</strong> o utilizador escreve as notas
+                diretamente no teclado.
+            </li>
+
+            <li>
+                <strong>Windows Forms:</strong> as notas são introduzidas
+                em caixas de texto e o resultado aparece numa janela.
+            </li>
+        </ul>
+
+        <p>
+            A versão gráfica é normalmente mais intuitiva para o utilizador.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Erro comum e correção</h2>
+
+        <p>
+            Um erro comum em Windows Forms é esquecer associar
+            corretamente os eventos aos botões.
+        </p>
+
+        <p>
+            A correção é verificar se os métodos de eventos
+            estão ligados aos componentes da interface.
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Mini-trecho em C#</h2>
+
+<pre><code>// Consola
+
+Console.Write("Nome: ");
+string nome = Console.ReadLine();
+
+Console.WriteLine("Olá " + nome);
+
+// Windows Forms
+
+private void button1_Click(object sender, EventArgs e)
+{
+    label1.Text = "Olá " + textBox1.Text;
+}</code></pre>
+
+    </section>
+
+    <section class="info-card">
+
+        <a class="btn secondary" href="avaliacao2-atividade-7.html">
+            ← Atividade anterior
+        </a>
+
+        <a class="btn primary" href="avaliacao2-conclusao.html">
+            Ver conclusão →
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025/2026 — Inês Duarte Justo | 12.º TGEI</p>
+</footer>
+
+</body>
+</html>
