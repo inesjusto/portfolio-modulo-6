@@ -355,3 +355,85 @@ footer {
         flex-direction: column;
     }
 }
+
+.school-flow {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: auto;
+}
+
+.school-flow-box {
+    width: 220px;
+    min-height: 65px;
+    border: 3px solid #1e3a8a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    background: white;
+    text-align: center;
+}
+
+.school-flow-oval {
+    width: 150px;
+    height: 60px;
+    border: 3px solid #1e3a8a;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    background: #eff6ff;
+}
+
+.school-flow-arrow {
+    font-size: 2rem;
+    margin: 6px 0;
+}
+
+.school-flow-decision {
+    width: 120px;
+    height: 120px;
+    border: 3px solid #1e3a8a;
+    transform: rotate(45deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    margin: 24px 0;
+}
+
+.school-flow-decision span {
+    transform: rotate(-45deg);
+    font-weight: 800;
+    text-align: center;
+}
+
+.school-flow-branches {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    margin-top: 10px;
+    align-items: start;
+}
+
+.school-flow-path {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.school-flow-label {
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.school-flow-label.sim {
+    color: #15803d;
+}
+
+.school-flow-label.nao {
+    color: #b91c1c;
+}
