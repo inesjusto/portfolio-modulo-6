@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays — Ficha de Trabalho 10</title>
+    <link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header class="topbar" data-component="site-header">
+    <a class="logo" href="index.html" aria-label="Página inicial do portfólio">
+        <span>IJ</span>
+        <div>
+            <strong>Portfólio M6</strong>
+            <small>Fundamentos da Programação</small>
+        </div>
+    </a>
+
+    <button class="nav-toggle" type="button" data-component="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" data-component="site-nav" aria-label="Navegação principal"></nav>
+</header>
+
+<main>
+
+    <section class="section-title">
+        <p>Ficha de Trabalho 10</p>
+        <h2>Arrays em Programação</h2>
+    </section>
+
+    <section class="info-card">
+        <h2>O que é um array?</h2>
+
+        <p>
+            Um array, também chamado vetor, é uma estrutura de dados
+            que permite guardar vários valores do mesmo tipo numa só variável.
+        </p>
+
+        <p>
+            Cada valor fica guardado numa posição organizada e numerada,
+            o que facilita a leitura, escrita, pesquisa e ordenação dos dados.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Índices ou posições</h2>
+
+        <p>
+            O índice indica a posição de cada elemento dentro do array.
+            Normalmente, a primeira posição começa no índice 0.
+        </p>
+
+        <p>
+            Por exemplo, num array com 5 posições, os índices são:
+            0, 1, 2, 3 e 4.
+        </p>
+
+        <div class="array-example">
+            <div class="array-cell">
+                <span class="index">0</span>
+                <span class="value">12</span>
+            </div>
+
+            <div class="array-cell">
+                <span class="index">1</span>
+                <span class="value">8</span>
+            </div>
+
+            <div class="array-cell">
+                <span class="index">2</span>
+                <span class="value">25</span>
+            </div>
+
+            <div class="array-cell">
+                <span class="index">3</span>
+                <span class="value">4</span>
+            </div>
+
+            <div class="array-cell">
+                <span class="index">4</span>
+                <span class="value">18</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="grid">
+
+        <article class="card">
+            <span class="number">01</span>
+            <h3>Inicialização</h3>
+
+            <p>
+                Inicializar um array significa atribuir valores às suas posições.
+                Pode ser feito com valores fixos ou com dados introduzidos pelo utilizador.
+            </p>
+        </article>
+
+        <article class="card">
+            <span class="number">02</span>
+            <h3>Pesquisa sequencial</h3>
+
+            <p>
+                Consiste em percorrer o array posição a posição até encontrar
+                o valor procurado ou chegar ao fim.
+            </p>
+        </article>
+
+        <article class="card">
+            <span class="number">03</span>
+            <h3>FIFO</h3>
+
+            <p>
+                FIFO significa First In, First Out.
+                O primeiro elemento a entrar é o primeiro a sair,
+                como numa fila.
+            </p>
+        </article>
+
+        <article class="card">
+            <span class="number">04</span>
+            <h3>LIFO</h3>
+
+            <p>
+                LIFO significa Last In, First Out.
+                O último elemento a entrar é o primeiro a sair,
+                como numa pilha.
+            </p>
+        </article>
+
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplos em pseudocódigo</h2>
+
+        <h3>Inicializar todas as posições com zero</h3>
+
+<pre><code>Para i ← 0 até 4
+    vetor[i] ← 0
+Fim Para</code></pre>
+
+        <h3>Preencher com valores introduzidos pelo utilizador</h3>
+
+<pre><code>Para i ← 0 até 4
+    Escrever "Introduza um valor:"
+    Ler vetor[i]
+Fim Para</code></pre>
+
+        <h3>Pesquisa sequencial</h3>
+
+<pre><code>encontrado ← Falso
+
+Para i ← 0 até 4
+    Se vetor[i] = valorProcurado então
+        encontrado ← Verdadeiro
+    Fim Se
+Fim Para</code></pre>
+
+    </section>
+
+    <section class="info-card">
+        <h2>Exemplo de pesquisa sequencial</h2>
+
+        <p>
+            Array inicial:
+        </p>
+
+        <p>
+            <strong>[12, 8, 25, 4, 18]</strong>
+        </p>
+
+        <p>
+            Valor procurado: <strong>25</strong>
+        </p>
+
+        <p>
+            O programa começa na posição 0 e compara cada elemento.
+            Quando chega à posição 2, encontra o valor 25.
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>FIFO e LIFO</h2>
+
+        <h3>Exemplo FIFO — Fila</h3>
+
+        <p>
+            Numa fila, o primeiro elemento a entrar é o primeiro a sair.
+        </p>
+
+<pre><code>Entrada: 10 → 20 → 30
+
+Fila:
+[10] [20] [30]
+
+Sai primeiro:
+10</code></pre>
+
+        <h3>Exemplo LIFO — Pilha</h3>
+
+        <p>
+            Numa pilha, o último elemento a entrar é o primeiro a sair.
+        </p>
+
+<pre><code>Entrada:
+10
+20
+30
+
+Pilha:
+[30]
+[20]
+[10]
+
+Sai primeiro:
+30</code></pre>
+
+    </section>
+
+    <section class="info-card">
+        <h2>Ordenação de arrays</h2>
+
+        <p>
+            Ordenar um array significa colocar os seus valores numa determinada ordem,
+            por exemplo, do menor para o maior.
+        </p>
+
+        <p>
+            Array inicial:
+            <strong>25 | 8 | 18 | 4 | 12</strong>
+        </p>
+
+        <p>
+            Passagem 1:
+            <strong>8 | 25 | 18 | 4 | 12</strong>
+        </p>
+
+        <p>
+            Passagem 2:
+            <strong>8 | 18 | 25 | 4 | 12</strong>
+        </p>
+
+        <p>
+            Array final ordenado:
+            <strong>4 | 8 | 12 | 18 | 25</strong>
+        </p>
+    </section>
+
+    <section class="info-card">
+        <h2>Exercício em Visual C#</h2>
+
+        <p>
+            No Visual C#, pode ser criada uma aplicação Windows Forms
+            com botões para iniciar o array, pesquisar valores e ordenar elementos.
+        </p>
+
+        <p>
+            Esta parte da página pode incluir capturas de ecrã da aplicação,
+            mostrando a interface, os botões e os resultados obtidos.
+        </p>
+
+        <div class="project-gallery">
+            <img src="assets/img/arrays1.png" alt="Print do projeto de arrays">
+            <img src="assets/img/arrays2.png" alt="Print do projeto de arrays">
+            <img src="assets/img/arrays3.png" alt="Print do projeto de arrays">
+        </div>
+    </section>
+
+    <section class="info-card">
+        <h2>Reflexão final</h2>
+
+        <p>
+            Os arrays são importantes porque permitem guardar vários dados
+            de forma organizada e fácil de aceder. Através dos índices,
+            conseguimos trabalhar com cada posição individualmente.
+            Algoritmos como inicialização, pesquisa, inserção, remoção
+            e ordenação ajudam a manipular os dados de forma eficiente.
+            Este tema é essencial na programação, pois muitos problemas
+            exigem guardar e processar conjuntos de valores.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025/2026 — Inês Duarte Justo | 12.º TGEI</p>
+</footer>
+
+</body>
+</html>

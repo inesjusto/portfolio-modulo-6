@@ -12,10 +12,11 @@ body {
 
 .topbar {
     width: 100%;
-    padding: 22px 7%;
+    padding: 16px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 28px;
     background: white;
     box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
     position: sticky;
@@ -27,6 +28,9 @@ body {
     display: flex;
     align-items: center;
     gap: 12px;
+    color: #111827;
+    text-decoration: none;
+    flex-shrink: 0;
 }
 
 .logo span {
@@ -51,16 +55,84 @@ body {
     color: #6b7280;
 }
 
-nav a {
-    margin-left: 24px;
-    text-decoration: none;
-    color: #374151;
-    font-weight: 600;
-    transition: 0.3s;
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
 }
 
-nav a:hover {
+.site-nav a,
+.nav-group summary {
+    border-radius: 12px;
+    color: #374151;
+    cursor: pointer;
+    display: block;
+    font-weight: 700;
+    padding: 10px 12px;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.site-nav a:hover,
+.nav-group summary:hover,
+.site-nav a.active,
+.nav-group.active > summary {
+    background: #eff6ff;
     color: #1e3a8a;
+}
+
+.nav-group {
+    position: relative;
+}
+
+.nav-group summary {
+    list-style: none;
+}
+
+.nav-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.nav-group summary::after {
+    content: "▾";
+    font-size: 0.75rem;
+    margin-left: 8px;
+}
+
+.nav-submenu {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.14);
+    display: grid;
+    gap: 4px;
+    min-width: 220px;
+    padding: 8px;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 10px);
+    z-index: 120;
+}
+
+.nav-toggle {
+    background: #eff6ff;
+    border: 1px solid #c7d2fe;
+    border-radius: 12px;
+    cursor: pointer;
+    display: none;
+    height: 44px;
+    width: 48px;
+}
+
+.nav-toggle span {
+    background: #1e3a8a;
+    border-radius: 999px;
+    display: block;
+    height: 3px;
+    margin: 5px auto;
+    width: 22px;
 }
 
 main {
@@ -240,17 +312,42 @@ footer {
 
 @media (max-width: 700px) {
     .topbar {
-        flex-direction: column;
-        gap: 18px;
+        align-items: flex-start;
+        flex-direction: row;
+        flex-wrap: wrap;
     }
 
-    nav {
-        text-align: center;
+    .nav-toggle {
+        display: block;
+        margin-left: auto;
     }
 
-    nav a {
-        display: inline-block;
-        margin: 8px;
+    .site-nav {
+        display: none;
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .topbar.nav-open .site-nav {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .nav-group {
+        width: 100%;
+    }
+
+    .nav-submenu {
+        border-radius: 12px;
+        box-shadow: none;
+        margin-top: 6px;
+        position: static;
+        width: 100%;
+    }
+
+    .site-nav a,
+    .nav-group summary {
+        width: 100%;
     }
 
     .hero h1 {
@@ -436,4 +533,56 @@ footer {
 
 .school-flow-label.nao {
     color: #b91c1c;
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.project-gallery img {
+    width: 100%;
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.12);
+    transition: 0.3s;
+}
+
+.project-gallery img:hover {
+    transform: scale(1.03);
+}
+
+.array-example {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.array-cell {
+    width: 80px;
+    border: 2px solid #1e3a8a;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+}
+
+.index {
+    display: block;
+    background: #1e3a8a;
+    color: white;
+    padding: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.value {
+    display: block;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
 }

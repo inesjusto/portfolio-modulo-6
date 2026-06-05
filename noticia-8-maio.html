@@ -6,31 +6,27 @@
     <title>Notícia — 8 de maio</title>
 
     <link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-<header class="topbar">
-
-    <div class="logo">
+<header class="topbar" data-component="site-header">
+    <a class="logo" href="index.html" aria-label="Página inicial do portfólio">
         <span>IJ</span>
-
         <div>
             <strong>Portfólio M6</strong>
             <small>Fundamentos da Programação</small>
         </div>
-    </div>
+    </a>
 
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="conteudos-modulo.html">Conteúdos</a>
-        <a href="csharp.html">C#</a>
-        <a href="fluxogramas.html">Ficha de Trabalho 9</a>  
-        <a href="trabalho-avaliacao-2.html">Avaliação 2</a>
-        <a href="noticia-do-dia.html">Notícias</a>
-        <a href="inteligencia-artificial.html">IA</a>
-    </nav>
+    <button class="nav-toggle" type="button" data-component="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
+    <nav id="site-nav" class="site-nav" data-component="site-nav" aria-label="Navegação principal"></nav>
 </header>
 
 <main>
